@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hôtel Résidence Nirala — Grand-Bassam, Côte d'Ivoire</title>
+<meta name="description" content="Hôtel Résidence Nirala, à Grand-Bassam (Bonoua) : chambres confortables, restaurant, et espaces pour séminaires, formations et célébrations. Réservez votre séjour ou votre événement.">
+<meta property="og:title" content="Hôtel Résidence Nirala — Grand-Bassam">
+<meta property="og:description" content="Chambres, restaurant et salles pour séminaires & événements, à deux pas de Grand-Bassam.">
+<meta name="theme-color" content="#B9832F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FCFAF6; --sand:#F5EFE4; --sand2:#EFE7D8; --surface:#ffffff;
+    --ink:#2A2521; --ink2:#5A5148; --muted:#8A8073; --line:#EAE2D5; --line2:#F0EAE0;
+    --gold:#B9832F; --gold-d:#9C6C22; --gold-soft:#F3E9D6; --ocean:#2C7A80;
+    --sh:0 1px 2px rgba(42,37,33,.05); --sh2:0 16px 40px rgba(42,37,33,.10);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink2);font-family:'Inter',system-ui,sans-serif;font-size:16px;
+    line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;color:var(--ink);line-height:1.12;font-weight:600;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
+  .muted{color:var(--muted)}
+  .btn{font-family:'Inter';font-weight:600;font-size:14.5px;padding:13px 24px;border-radius:100px;
+    display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:1px solid transparent;transition:.2s}
+  .btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:var(--gold-d)}
+  .btn-light{background:#fff;color:var(--ink);border-color:var(--line)}.btn-light:hover{border-color:#d8ccb8}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(252,250,246,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand .mark{width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-d);
+    display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-weight:700;font-size:19px}
+  .brand b{font-family:'Fraunces';font-weight:600;font-size:19px;color:var(--ink);display:block;line-height:1.05}
+  .brand small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .navlinks{display:flex;gap:30px;align-items:center}
+  .navlinks a{font-size:14.5px;color:var(--ink2);font-weight:500}
+  .navlinks a:hover{color:var(--gold-d)}
+  .navtoggle{display:none;background:none;border:none;color:var(--ink);cursor:pointer}
+
+  /* hero */
+  .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero .bg{position:absolute;inset:0;background:#6a5636 center/cover no-repeat;z-index:0}
+  .hero .bg img{width:100%;height:100%;object-fit:cover}
+  .hero:after{content:"";position:absolute;inset:0;z-index:1;
+    background:linear-gradient(180deg,rgba(20,15,8,.28) 0%,rgba(20,15,8,.05) 40%,rgba(20,15,8,.72) 100%)}
+  .hero .inner{position:relative;z-index:2;padding:0 0 68px}
+  .hero .eyebrow{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:#F3E4C6;font-weight:600;margin-bottom:20px}
+  .hero h1{color:#fff;font-size:clamp(40px,6.4vw,74px);font-weight:600;max-width:15ch;line-height:1.04}
+  .hero p{font-size:clamp(16px,2vw,19px);color:rgba(255,255,255,.9);max-width:50ch;margin:22px 0 32px}
+  .hero .actions{display:flex;gap:13px;flex-wrap:wrap}
+  .hero .stripe{position:relative;z-index:2;background:rgba(255,255,255,.1);backdrop-filter:blur(6px);
+    border-top:1px solid rgba(255,255,255,.18)}
+  .hero .stripe .wrap{display:flex;gap:40px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+  .hero .stripe .it{display:flex;align-items:center;gap:10px;color:#fff;font-size:14px}
+  .hero .stripe .it svg{width:18px;height:18px;opacity:.9}
+
+  section.pad{padding:96px 0}
+  .shead{max-width:660px;margin-bottom:50px}
+  .shead .tag{color:var(--gold-d);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+  .shead h2{font-size:clamp(30px,4.4vw,46px);margin:14px 0 16px}
+  .shead p{color:var(--ink2);font-size:17px}
+  .center{text-align:center;margin-left:auto;margin-right:auto}
+
+  /* intro */
+  .intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .intro .imgwrap{border-radius:20px;overflow:hidden;box-shadow:var(--sh2);aspect-ratio:4/3.2;background:var(--sand2)}
+  .intro .imgwrap img{width:100%;height:100%;object-fit:cover}
+  .intro .lead{font-family:'Fraunces';font-size:clamp(22px,2.6vw,28px);color:var(--ink);font-weight:500;line-height:1.35}
+  .intro p{margin-top:18px;color:var(--ink2)}
+  .miniStats{display:flex;gap:34px;margin-top:26px;flex-wrap:wrap}
+  .miniStats .n{font-family:'Fraunces';font-size:32px;color:var(--gold-d);font-weight:600}
+  .miniStats .l{font-size:13.5px;color:var(--muted)}
+
+  /* rooms */
+  .rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .room{background:#fff;border:1px solid var(--line2);border-radius:20px;overflow:hidden;box-shadow:var(--sh);transition:box-shadow .25s,transform .25s}
+  .room:hover{box-shadow:var(--sh2);transform:translateY(-4px)}
+  .room .pic{aspect-ratio:4/3;overflow:hidden;background:var(--sand2)}
+  .room .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .room:hover .pic img{transform:scale(1.05)}
+  .room .body{padding:24px}
+  .room h3{font-size:22px;margin-bottom:8px}
+  .room p{font-size:14.5px;color:var(--ink2);margin-bottom:14px}
+  .room .am{display:flex;flex-wrap:wrap;gap:8px}
+  .room .am span{font-size:12.5px;color:var(--ink2);background:var(--sand);border-radius:100px;padding:5px 12px}
+
+  /* amenities */
+  .amen{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 24px}
+  .amenity{display:flex;flex-direction:column;gap:12px}
+  .amenity .ic{color:var(--gold-d)} .amenity .ic svg{width:30px;height:30px;display:block}
+  .amenity h4{font-size:17px;font-weight:600}
+  .amenity p{font-size:14px;color:var(--ink2)}
+
+  /* events split */
+  .events{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .events .pic{border-radius:20px;overflow:hidden;box-shadow:var(--sh2);aspect-ratio:5/4;background:var(--sand2)}
+  .events .pic img{width:100%;height:100%;object-fit:cover}
+  .events ul{list-style:none;margin-top:20px}
+  .events li{display:flex;gap:13px;padding:13px 0;border-top:1px solid var(--line2);font-size:15px;color:var(--ink)}
+  .events li:first-child{border-top:none}
+  .events li svg{width:20px;height:20px;color:var(--gold-d);flex-shrink:0;margin-top:2px}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+  .gallery a{overflow:hidden;border-radius:14px;background:var(--sand2)}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .gallery a:hover img{transform:scale(1.06)}
+  .gallery .tall{grid-row:span 2}
+  .gallery .wide{grid-column:span 2}
+
+  /* reserve band */
+  .reserve{position:relative;border-radius:24px;overflow:hidden;color:#fff}
+  .reserve .bg{position:absolute;inset:0;z-index:0;background:#5f4a2a}
+  .reserve .bg img{width:100%;height:100%;object-fit:cover}
+  .reserve:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(30,22,10,.82),rgba(30,22,10,.45))}
+  .reserve .in{position:relative;z-index:2;padding:64px 52px;max-width:640px}
+  .reserve h2{color:#fff;font-size:clamp(28px,3.8vw,40px);margin-bottom:14px}
+  .reserve p{color:rgba(255,255,255,.9);margin-bottom:26px;font-size:17px}
+
+  /* contact */
+  .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px}
+  .cinfo li{list-style:none;padding:20px 0;border-top:1px solid var(--line2);display:flex;gap:15px}
+  .cinfo li:first-child{border-top:none}
+  .cinfo .ic{color:var(--gold-d);flex-shrink:0;margin-top:2px}.cinfo .ic svg{width:22px;height:22px;display:block}
+  .cinfo .k{font-size:12.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .cinfo .v{font-family:'Fraunces';font-size:18px;color:var(--ink);font-weight:500}
+  .cinfo .v a:hover{color:var(--gold-d)}
+  form{background:#fff;border:1px solid var(--line2);border-radius:20px;padding:32px;box-shadow:var(--sh)}
+  .frow{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+  label{display:block;font-size:13px;color:var(--muted);margin:15px 0 7px;font-weight:500}
+  input,textarea,select{width:100%;background:var(--sand);border:1px solid var(--line);border-radius:11px;color:var(--ink);
+    padding:12px 14px;font-family:inherit;font-size:15px;outline:none;transition:border .2s}
+  input:focus,textarea:focus,select:focus{border-color:var(--gold);background:#fff}
+  textarea{min-height:104px;resize:vertical}
+  form .btn{margin-top:20px;width:100%;justify-content:center}
+
+  footer{background:var(--ink);color:#d9d1c4;padding:56px 0 34px;margin-top:10px}
+  footer .brand b{color:#fff}.footer .brand small{color:#b3a894}
+  .fgrid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px}
+  .fgrid .about{max-width:34ch}.fgrid .about p{color:#a99f90;font-size:14px;margin-top:14px}
+  .fcol h5{font-family:'Inter';font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#a99f90;margin-bottom:13px}
+  .fcol a,.fcol div{display:block;color:#d9d1c4;font-size:14.5px;padding:4px 0}.fcol a:hover{color:#fff}
+  .fbar{margin-top:38px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#8f8676;font-size:13px}
+  .brand.dark .mark{border-color:#b3a894;color:#e7dcc9}.brand.dark b{color:#fff}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+
+  @media(max-width:940px){
+    .intro,.events,.contact{grid-template-columns:1fr;gap:36px}
+    .rooms{grid-template-columns:1fr 1fr}
+    .amen{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  }
+  @media(max-width:620px){
+    .navlinks{display:none}.navtoggle{display:block}
+    .navlinks.open{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:16px 26px;gap:15px}
+    .rooms,.amen,.frow{grid-template-columns:1fr}
+    section.pad{padding:64px 0}
+    .reserve .in{padding:44px 26px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <span class="mark">N</span>
+      <div><b>Résidence Nirala</b><small>Grand-Bassam · Côte d'Ivoire</small></div>
+    </div>
+    <nav class="navlinks" id="nav">
+      <a href="#hotel">L'hôtel</a>
+      <a href="#chambres">Chambres</a>
+      <a href="#evenements">Séminaires &amp; événements</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-gold">Réserver</a>
+    </nav>
+    <button class="navtoggle" id="navtoggle" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="bg"><img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=1900&q=80" alt="Piscine et cadre de l'hôtel" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralahero/1900/1100'"></div>
+  <div style="width:100%">
+    <div class="wrap inner">
+      <div class="eyebrow reveal">Hôtel &middot; Résidence &middot; Événements</div>
+      <h1 class="reveal">Un havre de calme aux portes de Grand-Bassam.</h1>
+      <p class="reveal">Des chambres confortables, une table généreuse et des espaces pensés pour vos séminaires et célébrations — à quelques minutes de la plage historique de Grand-Bassam.</p>
+      <div class="actions reveal">
+        <a href="#contact" class="btn btn-gold">Réserver un séjour</a>
+        <a href="#evenements" class="btn btn-ghost">Organiser un événement</a>
+      </div>
+    </div>
+    <div class="stripe">
+      <div class="wrap">
+        <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg>Chambres tout confort</div>
+        <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 11h16M6 11V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4M5 11v8M19 11v8"/></svg>Restaurant sur place</div>
+        <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v16"/></svg>Salles séminaires &amp; fêtes</div>
+        <div class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 15c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1M2 20c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1"/><circle cx="12" cy="7" r="3"/></svg>Plage à proximité</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="pad" id="hotel">
+  <div class="wrap intro">
+    <div class="reveal">
+      <div class="shead" style="margin-bottom:22px"><div class="tag">Bienvenue</div></div>
+      <p class="lead">La Résidence Nirala, c'est l'hospitalité ivoirienne dans un cadre paisible, entre ville et littoral.</p>
+      <p>Que vous voyagiez pour affaires, pour un séjour de détente ou pour organiser une formation, vous trouverez ici un accueil chaleureux, des chambres soignées et une équipe attentive à chaque détail de votre séjour.</p>
+      <p>Idéalement située dans la région de Grand-Bassam, la résidence conjugue la tranquillité d'un lieu de villégiature et la proximité des sites touristiques et de la plage.</p>
+      <div class="miniStats">
+        <div><div class="n">30+</div><div class="l">années d'accueil</div></div>
+        <div><div class="n">2</div><div class="l">salles pour vos événements</div></div>
+        <div><div class="n">7j/7</div><div class="l">réception &amp; restauration</div></div>
+      </div>
+    </div>
+    <div class="imgwrap reveal">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80" alt="Façade et jardin de la résidence" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralaintro/1200/900'">
+    </div>
+  </div>
+</section>
+
+<!-- CHAMBRES -->
+<section class="pad" id="chambres" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="shead center reveal">
+      <div class="tag">Nos chambres</div>
+      <h2>Un repos mérité, dans un cadre soigné.</h2>
+      <p>Trois catégories de chambres, toutes climatisées, pour un séjour d'une nuit comme d'une longue étape.</p>
+    </div>
+    <div class="rooms">
+      <div class="room reveal">
+        <div class="pic"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=80" alt="Chambre Confort" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralaroom1/1000/750'"></div>
+        <div class="body">
+          <h3>Chambre Confort</h3>
+          <p>L'essentiel avec le sourire : un lit douillet, une salle d'eau privée et tout le nécessaire pour bien dormir.</p>
+          <div class="am"><span>Climatisation</span><span>Salle d'eau privée</span><span>Wi-Fi</span><span>TV</span></div>
+        </div>
+      </div>
+      <div class="room reveal">
+        <div class="pic"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80" alt="Chambre Supérieure" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralaroom2/1000/750'"></div>
+        <div class="body">
+          <h3>Chambre Supérieure</h3>
+          <p>Plus d'espace et de lumière, pour les séjours prolongés ou les voyageurs qui aiment leurs aises.</p>
+          <div class="am"><span>Climatisation</span><span>Espace bureau</span><span>Wi-Fi</span><span>Mini-réfrigérateur</span></div>
+        </div>
+      </div>
+      <div class="room reveal">
+        <div class="pic"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1000&q=80" alt="Suite Résidence" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralaroom3/1000/750'"></div>
+        <div class="body">
+          <h3>Suite Résidence</h3>
+          <p>Notre plus bel hébergement : un coin salon, davantage d'intimité et un confort supérieur pour vos moments privilégiés.</p>
+          <div class="am"><span>Coin salon</span><span>Climatisation</span><span>Wi-Fi</span><span>Vue jardin</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="pad">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div class="tag">Services</div>
+      <h2>Tout ce qu'il faut pour un séjour serein.</h2>
+    </div>
+    <div class="amen">
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01"/></svg></span><h4>Wi-Fi gratuit</h4><p>Une connexion dans les chambres et les espaces communs.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3v7a3 3 0 0 0 6 0V3M8 3v18M16 3c-1.5 1.5-2 3-2 6s.5 4 2 5v7"/></svg></span><h4>Restaurant</h4><p>Cuisine ivoirienne et internationale, du petit-déjeuner au dîner.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="7" width="20" height="12" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></span><h4>Parking privé</h4><p>Un stationnement sécurisé au sein de la résidence.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v2M12 19v2M3 12h2M19 12h2M6 6l1.5 1.5M16.5 16.5 18 18M6 18l1.5-1.5M16.5 7.5 18 6"/><circle cx="12" cy="12" r="4"/></svg></span><h4>Climatisation</h4><p>Toutes les chambres sont climatisées pour votre confort.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h4>Réception 7j/7</h4><p>Une équipe disponible pour vos arrivées et vos demandes.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg></span><h4>Cadre calme</h4><p>Un environnement paisible, propice au repos et au travail.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 15c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1M2 20c2 0 3-1 5-1s3 1 5 1 3-1 5-1 3 1 5 1"/><circle cx="12" cy="7" r="3"/></svg></span><h4>Proche de la plage</h4><p>À quelques minutes du littoral et du quartier historique.</p></div>
+      <div class="amenity reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v16"/></svg></span><h4>Salles événements</h4><p>Des espaces modulables pour séminaires et célébrations.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ÉVÉNEMENTS -->
+<section class="pad" id="evenements" style="background:var(--sand)">
+  <div class="wrap events">
+    <div class="pic reveal"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=80" alt="Salle aménagée pour un séminaire" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralaevent/1200/960'"></div>
+    <div class="reveal">
+      <div class="shead" style="margin-bottom:18px"><div class="tag">Séminaires &amp; événements</div><h2 style="font-size:clamp(26px,3.6vw,38px)">Vos formations et célébrations, clés en main.</h2></div>
+      <p>La Résidence Nirala accueille depuis des années séminaires, ateliers de formation et réceptions. Nous mettons à votre disposition des salles, la restauration et l'hébergement de vos participants, sur un même site.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5 9-11"/></svg>Salles pour séminaires, formations &amp; ateliers</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5 9-11"/></svg>Réceptions, mariages &amp; célébrations familiales</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5 9-11"/></svg>Pauses-café, déjeuners et service traiteur</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 5 5 9-11"/></svg>Hébergement des participants sur place</li>
+      </ul>
+      <a href="#contact" class="btn btn-gold" style="margin-top:24px">Demander un devis</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="pad" id="galerie">
+  <div class="wrap">
+    <div class="shead reveal"><div class="tag">Galerie</div><h2>Un aperçu de la résidence.</h2></div>
+    <div class="gallery reveal">
+      <a class="wide tall"><img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1200&q=80" alt="Réception et hall d'accueil" onerror="this.onerror=null;this.src='https://picsum.photos/seed/nig1/1000/1000'"></a>
+      <a><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=700&q=80" alt="Salle de bain" onerror="this.onerror=null;this.src='https://picsum.photos/seed/nig2/600/600'"></a>
+      <a><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Espace restaurant" onerror="this.onerror=null;this.src='https://picsum.photos/seed/nig3/600/600'"></a>
+      <a class="wide"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="La plage à proximité" onerror="this.onerror=null;this.src='https://picsum.photos/seed/nig4/1000/500'"></a>
+      <a><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=700&q=80" alt="Chambre lumineuse" onerror="this.onerror=null;this.src='https://picsum.photos/seed/nig5/600/600'"></a>
+      <a><img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=700&q=80" alt="Détail cocktail au bar" onerror="this.onerror=null;this.src='https://picsum.photos/seed/nig6/600/600'"></a>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVE BAND -->
+<section class="pad" style="padding-top:10px">
+  <div class="wrap">
+    <div class="reserve reveal">
+      <div class="bg"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80" alt="Ambiance de la résidence au coucher du soleil" onerror="this.onerror=null;this.src='https://picsum.photos/seed/niralaband/1600/700'"></div>
+      <div class="in">
+        <h2>Réservez votre séjour ou votre événement.</h2>
+        <p>Notre réception vous répond et vous conseille pour trouver la formule idéale, du week-end en famille au séminaire d'entreprise.</p>
+        <div class="actions" style="display:flex;gap:13px;flex-wrap:wrap">
+          <a href="tel:+2250758333367" class="btn btn-gold">Appeler la réception</a>
+          <a href="https://wa.me/2250758333367" target="_blank" rel="noopener" class="btn btn-ghost">Écrire sur WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="pad" id="contact" style="padding-top:40px">
+  <div class="wrap contact">
+    <div class="reveal">
+      <div class="shead" style="margin-bottom:22px"><div class="tag">Contact &amp; accès</div><h2 style="font-size:clamp(26px,3.6vw,38px)">Nous trouver, nous joindre.</h2></div>
+      <ul class="cinfo">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-4.5-7-11a7 7 0 0 1 14 0c0 6.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><div class="k">Adresse</div><div class="v">Grand-Bassam / Bonoua<br><span style="font-weight:400;font-family:Inter;font-size:14px;color:var(--ink2)">Région Sud-Comoé, Côte d'Ivoire</span></div></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5c0 9 6 15 15 15l-1-4-4-1-2 2c-2-1-4-3-5-5l2-2-1-4-4-1Z"/></svg></span><div><div class="k">Réservations</div><div class="v"><a href="tel:+2250758333367">+225 05 58 33 33 67</a></div></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><div class="k">Réception</div><div class="v" style="font-weight:400;font-family:Inter;font-size:16px">Ouverte 7j/7</div></div></li>
+      </ul>
+    </div>
+    <form class="reveal" onsubmit="return sendForm(event)">
+      <div class="frow">
+        <div><label>Nom complet</label><input type="text" required placeholder="Votre nom"></div>
+        <div><label>Téléphone</label><input type="tel" required placeholder="+225 …"></div>
+      </div>
+      <div class="frow">
+        <div><label>Type de demande</label>
+          <select><option>Réservation de chambre</option><option>Séminaire / formation</option><option>Réception / événement</option><option>Autre</option></select>
+        </div>
+        <div><label>Dates souhaitées</label><input type="text" placeholder="ex. 12 – 14 août"></div>
+      </div>
+      <label>Votre message</label>
+      <textarea placeholder="Nombre de personnes, besoins particuliers…"></textarea>
+      <button class="btn btn-gold" type="submit">Envoyer ma demande
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="about">
+        <div class="brand dark"><span class="mark">N</span><div><b style="font-family:Fraunces;font-size:19px">Résidence Nirala</b></div></div>
+        <p>Hôtel, résidence et espace événementiel dans la région de Grand-Bassam. L'hospitalité ivoirienne, au calme.</p>
+      </div>
+      <div class="fcol"><h5>L'hôtel</h5><a href="#chambres">Chambres</a><a href="#evenements">Séminaires &amp; événements</a><a href="#galerie">Galerie</a><a href="#contact">Réserver</a></div>
+      <div class="fcol"><h5>Contact</h5><a href="tel:+2250758333367">+225 05 58 33 33 67</a><a href="https://wa.me/2250758333367" target="_blank" rel="noopener">WhatsApp</a><div>Grand-Bassam / Bonoua</div><div>Réception 7j/7</div></div>
+    </div>
+    <div class="fbar"><span>© 2026 Hôtel Résidence Nirala — Tous droits réservés.</span><span>Grand-Bassam · Côte d'Ivoire</span></div>
+  </div>
+</footer>
+
+<script>
+  var t=document.getElementById('navtoggle'),n=document.getElementById('nav');
+  t.addEventListener('click',function(){n.classList.toggle('open');});
+  n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  function sendForm(e){e.preventDefault();alert('Merci ! Sur le site en ligne, votre demande sera transmise directement à la réception de la résidence.');return false;}
+</script>
+</body>
+</html>
